@@ -1,0 +1,50 @@
+name: Bug Report
+description: The demo does not build or a CI configuration does not work
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happens, and what did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Run `docker build -t flutter-ci-demo .`
+        2. See error
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      options:
+        - Local Docker build
+        - Local Flutter build
+        - GitHub Actions
+        - GitLab CI/CD
+        - CircleCI
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      value: |
+        - Flutter version or image tag:
+        - Host OS and architecture:
+        - Docker version:
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log output
+      render: shell

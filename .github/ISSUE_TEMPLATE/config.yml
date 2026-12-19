@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problem with the Docker image
+    url: https://github.com/MobileDevOps/flutter-sdk-image/issues
+    about: Report problems with the Flutter or Android SDK in the build image there
+  - name: Security vulnerability
+    url: https://github.com/MobileDevOps/flutter-ci-demo/security/policy
+    about: Report security issues privately

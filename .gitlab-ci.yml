@@ -1,11 +1,15 @@
-image: mobiledevops/flutter-sdk-image:3.44.4
+image: mobiledevops/flutter-sdk-image:3.50.3
 
 stages:
-    - build
+  - build
 
 release_build:
-    stage: build
-    tags:
-      - shared
-    script:
-        - flutter build apk
+  stage: build
+  script:
+    - flutter pub get --enforce-lockfile
+    - flutter analyze
+    - flutter test
+    - flutter build apk
+  artifacts:
+    paths:
+      - build/app/outputs/flutter-apk/app-release.apk

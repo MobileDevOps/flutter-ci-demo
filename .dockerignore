@@ -1,0 +1,15 @@
+.git
+.github
+.dart_tool
+.idea
+build
+docs
+ios
+linux
+macos
+web
+windows
+android/.gradle
+android/local.properties
+*.iml
+.DS_Store
